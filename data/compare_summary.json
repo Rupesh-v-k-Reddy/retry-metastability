@@ -1,0 +1,48 @@
+{
+  "all": {
+    "n": 126,
+    "model_correct": 116,
+    "model_pct": 92.1,
+    "heuristic_correct": 113,
+    "heuristic_pct": 89.7
+  },
+  "e5_dedup": {
+    "n": 118,
+    "model_correct": 108,
+    "model_pct": 91.5,
+    "heuristic_correct": 105,
+    "heuristic_pct": 89.0
+  },
+  "distinct_keep_e7": {
+    "n": 108,
+    "model_correct": 98,
+    "model_pct": 90.7,
+    "heuristic_correct": 95,
+    "heuristic_pct": 88.0
+  },
+  "distinct_pure": {
+    "n": 104,
+    "model_correct": 94,
+    "model_pct": 90.4,
+    "heuristic_correct": 91,
+    "heuristic_pct": 87.5
+  },
+  "by_kind": {
+    "E4": {
+      "model": "52/56",
+      "heuristic": "50/56"
+    },
+    "E5": {
+      "model": "33/38",
+      "heuristic": "33/38"
+    },
+    "E1": {
+      "model": "24/24",
+      "heuristic": "23/24"
+    },
+    "E7": {
+      "model": "7/8",
+      "heuristic": "7/8"
+    }
+  }
+}

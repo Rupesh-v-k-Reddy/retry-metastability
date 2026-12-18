@@ -1,0 +1,32 @@
+gRPC Go sweep: 30 jobs to run (0 already done) -> data/tb_go_eviction.jsonl
+[1/30 92s] Deadlines + cancellation, leaf cannot abort          rep= 1 STUCK     rec= -1 base= 99.7% lost= 59.6% tail= 50.8% leaf_arr=62411 leaf_abort=0
+[2/30 184s] Deadlines + cancellation, leaf cannot abort, lazy leaf queue rep= 1 RECOVERED rec=  3 base= 99.7% lost= 15.9% tail=100.0% leaf_arr=46968 leaf_abort=0
+[3/30 275s] Deadlines + cancellation, leaf cannot abort, eager K=25 rep= 1 RECOVERED rec=  0 base= 99.7% lost=  9.0% tail=100.1% leaf_arr=40299 leaf_abort=0
+[4/30 367s] Deadlines + cancellation, leaf cannot abort, eager K=25 rep= 2 RECOVERED rec=  0 base=100.2% lost= 10.8% tail=100.0% leaf_arr=41878 leaf_abort=0
+[5/30 459s] Deadlines + cancellation, leaf cannot abort, lazy leaf queue rep= 2 RECOVERED rec= 10 base=100.2% lost= 21.9% tail= 96.6% leaf_arr=65879 leaf_abort=0
+[6/30 553s] Deadlines + cancellation, leaf cannot abort          rep= 2 STUCK     rec= -1 base=100.2% lost= 61.9% tail= 42.2% leaf_arr=62925 leaf_abort=0
+[7/30 646s] Deadlines + cancellation, leaf cannot abort          rep= 3 STUCK     rec= -1 base= 99.7% lost= 51.5% tail= 53.9% leaf_arr=60052 leaf_abort=0
+[8/30 738s] Deadlines + cancellation, leaf cannot abort, lazy leaf queue rep= 3 RECOVERED rec= 14 base= 99.7% lost= 19.5% tail= 99.7% leaf_arr=52499 leaf_abort=0
+[9/30 829s] Deadlines + cancellation, leaf cannot abort, eager K=25 rep= 3 RECOVERED rec=  0 base= 99.7% lost= 10.0% tail= 99.7% leaf_arr=41295 leaf_abort=0
+[10/30 920s] Deadlines + cancellation, leaf cannot abort, eager K=25 rep= 4 RECOVERED rec=  0 base=100.1% lost= 11.8% tail= 99.8% leaf_arr=42450 leaf_abort=0
+[11/30 1012s] Deadlines + cancellation, leaf cannot abort, lazy leaf queue rep= 4 RECOVERED rec=  5 base=100.1% lost= 17.7% tail= 99.9% leaf_arr=50718 leaf_abort=0
+[12/30 1106s] Deadlines + cancellation, leaf cannot abort          rep= 4 STUCK     rec= -1 base=100.1% lost= 58.4% tail= 49.8% leaf_arr=62110 leaf_abort=0
+[13/30 1199s] Deadlines + cancellation, leaf cannot abort          rep= 5 STUCK     rec= -1 base= 99.3% lost= 62.0% tail= 41.8% leaf_arr=63631 leaf_abort=0
+[14/30 1292s] Deadlines + cancellation, leaf cannot abort, lazy leaf queue rep= 5 RECOVERED rec=  3 base= 99.4% lost= 17.9% tail= 97.6% leaf_arr=65783 leaf_abort=0
+[15/30 1383s] Deadlines + cancellation, leaf cannot abort, eager K=25 rep= 5 RECOVERED rec=  0 base= 99.4% lost=  9.5% tail= 99.8% leaf_arr=40220 leaf_abort=0
+[16/30 1475s] Deadlines + cancellation, leaf cannot abort, eager K=25 rep= 6 RECOVERED rec=  0 base= 99.7% lost= 11.4% tail= 99.9% leaf_arr=39031 leaf_abort=0
+[17/30 1567s] Deadlines + cancellation, leaf cannot abort, lazy leaf queue rep= 6 RECOVERED rec= 17 base= 99.8% lost= 20.7% tail= 98.6% leaf_arr=67499 leaf_abort=0
+[18/30 1660s] Deadlines + cancellation, leaf cannot abort          rep= 6 STUCK     rec= -1 base= 99.8% lost= 62.8% tail= 50.1% leaf_arr=63011 leaf_abort=0
+[19/30 1754s] Deadlines + cancellation, leaf cannot abort          rep= 7 STUCK     rec= -1 base=100.1% lost= 48.8% tail= 51.1% leaf_arr=58941 leaf_abort=0
+[20/30 1846s] Deadlines + cancellation, leaf cannot abort, lazy leaf queue rep= 7 RECOVERED rec=  1 base=100.1% lost= 16.6% tail= 98.8% leaf_arr=60330 leaf_abort=0
+[21/30 1938s] Deadlines + cancellation, leaf cannot abort, eager K=25 rep= 7 RECOVERED rec=  0 base=100.1% lost=  9.7% tail=100.0% leaf_arr=38333 leaf_abort=0
+[22/30 2029s] Deadlines + cancellation, leaf cannot abort, eager K=25 rep= 8 RECOVERED rec=  0 base= 99.7% lost= 10.7% tail= 99.9% leaf_arr=45130 leaf_abort=0
+[23/30 2120s] Deadlines + cancellation, leaf cannot abort, lazy leaf queue rep= 8 RECOVERED rec=  9 base= 99.7% lost= 22.7% tail=105.1% leaf_arr=62016 leaf_abort=0
+[24/30 2214s] Deadlines + cancellation, leaf cannot abort          rep= 8 STUCK     rec= -1 base= 99.7% lost= 65.0% tail= 39.8% leaf_arr=64150 leaf_abort=0
+[25/30 2308s] Deadlines + cancellation, leaf cannot abort          rep= 9 STUCK     rec= -1 base= 99.7% lost= 54.7% tail= 41.4% leaf_arr=61122 leaf_abort=0
+[26/30 2399s] Deadlines + cancellation, leaf cannot abort, lazy leaf queue rep= 9 RECOVERED rec=  0 base= 99.7% lost= 14.6% tail=100.3% leaf_arr=36916 leaf_abort=0
+[27/30 2491s] Deadlines + cancellation, leaf cannot abort, eager K=25 rep= 9 RECOVERED rec=  0 base= 99.7% lost= 10.5% tail=100.0% leaf_arr=40133 leaf_abort=0
+[28/30 2582s] Deadlines + cancellation, leaf cannot abort, eager K=25 rep=10 RECOVERED rec=  0 base= 99.8% lost= 12.5% tail= 99.9% leaf_arr=41353 leaf_abort=0
+[29/30 2674s] Deadlines + cancellation, leaf cannot abort, lazy leaf queue rep=10 RECOVERED rec=  6 base= 99.8% lost= 21.3% tail= 97.3% leaf_arr=66551 leaf_abort=0
+[30/30 2768s] Deadlines + cancellation, leaf cannot abort          rep=10 STUCK     rec= -1 base= 99.8% lost= 59.4% tail= 57.5% leaf_arr=61840 leaf_abort=0
+Finished 30/30 jobs in 46.1 min (0 failures)

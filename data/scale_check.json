@@ -1,0 +1,138 @@
+[
+  {
+    "exp": "X1",
+    "workers": 10,
+    "queue": 50,
+    "rate": 120,
+    "horizon": 240,
+    "recovery": {
+      "at_risk": 30,
+      "excluded_pre": 0,
+      "events": 30,
+      "censored": 0,
+      "cutoff_s": 140,
+      "q25": 0,
+      "median": 1,
+      "q75": 6,
+      "p90": 8,
+      "maximum": 12
+    },
+    "prediction": {
+      "n_fp": 3,
+      "healthy_exists": true,
+      "stuck_exists": true,
+      "stuck_rate": 409.4558027836835,
+      "stuck_goodput": 0.3588054225567431,
+      "tipping_rate": 213.03820166022106,
+      "outage_healthy_exists": false,
+      "outage_rate": 479.9998196681668,
+      "reachable": true,
+      "pred": "metastable (finite lifetime)"
+    },
+    "mapped": "recovers",
+    "observed": "recovers",
+    "matched": true
+  },
+  {
+    "exp": "X4_10x",
+    "workers": 100,
+    "queue": 500,
+    "rate": 1200.0,
+    "horizon": 240,
+    "recovery": {
+      "at_risk": 10,
+      "excluded_pre": 0,
+      "events": 0,
+      "censored": 10,
+      "cutoff_s": 140,
+      "q25": null,
+      "median": null,
+      "q75": null,
+      "p90": null,
+      "maximum": null
+    },
+    "prediction": {
+      "n_fp": 3,
+      "healthy_exists": true,
+      "stuck_exists": true,
+      "stuck_rate": 4599.702725517937,
+      "stuck_goodput": 0.1086721629776693,
+      "tipping_rate": 2012.7615580150825,
+      "outage_healthy_exists": false,
+      "outage_rate": 4800.0,
+      "reachable": true,
+      "pred": "metastable (finite lifetime)"
+    },
+    "mapped": "recovers",
+    "observed": "metastable",
+    "matched": false
+  },
+  {
+    "exp": "X4_10x_long",
+    "workers": 100,
+    "queue": 500,
+    "rate": 1200.0,
+    "horizon": 600.0,
+    "recovery": {
+      "at_risk": 5,
+      "excluded_pre": 0,
+      "events": 0,
+      "censored": 5,
+      "cutoff_s": 500,
+      "q25": null,
+      "median": null,
+      "q75": null,
+      "p90": null,
+      "maximum": null
+    },
+    "prediction": {
+      "n_fp": 3,
+      "healthy_exists": true,
+      "stuck_exists": true,
+      "stuck_rate": 4599.702725517937,
+      "stuck_goodput": 0.1086721629776693,
+      "tipping_rate": 2012.7615580150825,
+      "outage_healthy_exists": false,
+      "outage_rate": 4800.0,
+      "reachable": true,
+      "pred": "metastable (finite lifetime)"
+    },
+    "mapped": "recovers",
+    "observed": "metastable",
+    "matched": false
+  },
+  {
+    "exp": "X4",
+    "workers": 833,
+    "queue": 4167,
+    "rate": 10000.0,
+    "horizon": 150.0,
+    "recovery": {
+      "at_risk": 5,
+      "excluded_pre": 0,
+      "events": 0,
+      "censored": 5,
+      "cutoff_s": 80,
+      "q25": null,
+      "median": null,
+      "q75": null,
+      "p90": null,
+      "maximum": null
+    },
+    "prediction": {
+      "n_fp": 3,
+      "healthy_exists": true,
+      "stuck_exists": true,
+      "stuck_rate": 39652.079108220125,
+      "stuck_goodput": 0.023082387089087286,
+      "tipping_rate": 16676.637056383348,
+      "outage_healthy_exists": false,
+      "outage_rate": 40000.0,
+      "reachable": true,
+      "pred": "metastable"
+    },
+    "mapped": "metastable",
+    "observed": "metastable",
+    "matched": true
+  }
+]

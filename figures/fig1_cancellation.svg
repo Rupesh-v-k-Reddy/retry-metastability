@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 410" width="760" height="410" style="background:#fff;font-family:-apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif">
+<text x="20" y="26" font-size="14" font-weight="700" fill="#1a1a1a">Cancellation reduces the deficit under exponential service</text>
+<text x="20" y="44" font-size="11" fill="#555">Goodput deficit from 60 to 240 s at depth 3. Counts show runs with no recovery.</text>
+<line x1="290.0" y1="64" x2="290.0" y2="344" stroke="#ececec" stroke-width="1"/>
+<text x="290.0" y="360" text-anchor="middle" font-size="10.5" fill="#666">0%</text>
+<line x1="387.5" y1="64" x2="387.5" y2="344" stroke="#ececec" stroke-width="1"/>
+<text x="387.5" y="360" text-anchor="middle" font-size="10.5" fill="#666">25%</text>
+<line x1="485.0" y1="64" x2="485.0" y2="344" stroke="#ececec" stroke-width="1"/>
+<text x="485.0" y="360" text-anchor="middle" font-size="10.5" fill="#666">50%</text>
+<line x1="582.5" y1="64" x2="582.5" y2="344" stroke="#ececec" stroke-width="1"/>
+<text x="582.5" y="360" text-anchor="middle" font-size="10.5" fill="#666">75%</text>
+<line x1="680.0" y1="64" x2="680.0" y2="344" stroke="#ececec" stroke-width="1"/>
+<text x="680.0" y="360" text-anchor="middle" font-size="10.5" fill="#666">100%</text>
+<line x1="300.9" y1="60" x2="300.9" y2="344" stroke="#555" stroke-width="1" stroke-dasharray="4,3"/>
+<text x="304.9" y="58" font-size="10" fill="#444">nominal shortfall 2.8%</text>
+<text x="280" y="85" text-anchor="end" font-size="11" fill="#222">Full jitter at every layer</text>
+<rect x="290" y="73" width="388.0" height="17" rx="1.5" fill="#c9cbc2"/>
+<text x="672.0" y="85" text-anchor="end" font-size="10.5" fill="#222">99.5% (30/30)</text>
+<text x="280" y="112" text-anchor="end" font-size="11" fill="#222">Cancellation, leaf cannot abort</text>
+<rect x="290" y="100" width="67.0" height="17" rx="1.5" fill="#c9cbc2"/>
+<text x="363.0" y="112" font-size="10.5" fill="#333">17.2% (0/30)</text>
+<text x="280" y="139" text-anchor="end" font-size="11" fill="#222">No retries</text>
+<rect x="290" y="127" width="65.0" height="17" rx="1.5" fill="#c9cbc2"/>
+<text x="361.0" y="139" font-size="10.5" fill="#333">16.7% (0/30)</text>
+<text x="280" y="166" text-anchor="end" font-size="11" fill="#222">Retry budget</text>
+<rect x="290" y="154" width="63.1" height="17" rx="1.5" fill="#c9cbc2"/>
+<text x="359.1" y="166" font-size="10.5" fill="#333">16.2% (0/30)</text>
+<text x="280" y="193" text-anchor="end" font-size="11" fill="#222">Deadlines + cancellation, leaf cannot abort</text>
+<rect x="290" y="181" width="58.3" height="17" rx="1.5" fill="#c9cbc2"/>
+<text x="354.3" y="193" font-size="10.5" fill="#333">14.9% (0/30)</text>
+<text x="280" y="220" text-anchor="end" font-size="11" fill="#222">Deadline propagation only</text>
+<rect x="290" y="208" width="55.6" height="17" rx="1.5" fill="#c9cbc2"/>
+<text x="351.6" y="220" font-size="10.5" fill="#333">14.2% (0/30)</text>
+<text x="280" y="247" text-anchor="end" font-size="11" fill="#222">No retries + deadlines + cancellation</text>
+<rect x="290" y="235" width="13.6" height="17" rx="1.5" fill="#2d74b3"/>
+<text x="309.6" y="247" font-size="10.5" fill="#333">3.5% (0/30)</text>
+<text x="280" y="274" text-anchor="end" font-size="11" fill="#222">Cancellation</text>
+<rect x="290" y="262" width="13.0" height="17" rx="1.5" fill="#2d74b3"/>
+<text x="309.0" y="274" font-size="10.5" fill="#333">3.3% (0/30)</text>
+<text x="280" y="301" text-anchor="end" font-size="11" fill="#222">Deadlines + cancellation + budget</text>
+<rect x="290" y="289" width="11.4" height="17" rx="1.5" fill="#2d74b3"/>
+<text x="307.4" y="301" font-size="10.5" fill="#333">2.9% (0/30)</text>
+<text x="280" y="328" text-anchor="end" font-size="11" fill="#222">Deadlines + cancellation</text>
+<rect x="290" y="316" width="10.9" height="17" rx="1.5" fill="#2d74b3"/>
+<text x="306.9" y="328" font-size="10.5" fill="#333">2.8% (0/30)</text>
+<text x="20" y="388" font-size="10" fill="#666">Blue bars include cancellation of work in service at every tier.</text>
+<text x="20" y="402" font-size="10" fill="#666">No retries and Retry budget come from experiment E1 with the same seeds.</text>
+</svg>

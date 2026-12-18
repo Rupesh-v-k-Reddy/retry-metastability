@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 340" width="740" height="340" style="background:#fff;font-family:-apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif">
+<text x="20" y="26" font-size="14" font-weight="700" fill="#1a1a1a">At depth 1, fewer runs start healthy as load rises</text>
+<text x="20" y="44" font-size="11" fill="#555">Time to first recovery among runs with a healthy baseline (median and interquartile range, log scale in 1 + seconds)</text>
+<line x1="90" y1="224.0" x2="690" y2="224.0" stroke="#ececec" stroke-width="1"/>
+<text x="80" y="228.0" text-anchor="end" font-size="10.5" fill="#555">0 s</text>
+<line x1="90" y1="206.6" x2="690" y2="206.6" stroke="#ececec" stroke-width="1"/>
+<text x="80" y="210.6" text-anchor="end" font-size="10.5" fill="#555">1 s</text>
+<line x1="90" y1="163.8" x2="690" y2="163.8" stroke="#ececec" stroke-width="1"/>
+<text x="80" y="167.8" text-anchor="end" font-size="10.5" fill="#555">10 s</text>
+<line x1="90" y1="108.2" x2="690" y2="108.2" stroke="#ececec" stroke-width="1"/>
+<text x="80" y="112.2" text-anchor="end" font-size="10.5" fill="#555">100 s</text>
+<line x1="90" y1="68.0" x2="690" y2="68.0" stroke="#ececec" stroke-width="1"/>
+<text x="80" y="72.0" text-anchor="end" font-size="10.5" fill="#555">500 s</text>
+<line x1="90" y1="68.0" x2="690" y2="68.0" stroke="#888" stroke-width="1" stroke-dasharray="4,3"/>
+<text x="94" y="63.0" font-size="10" fill="#555">end of observation window (500 s)</text>
+<text x="70" y="250" font-size="10.5" fill="#555">&#961;</text>
+<text x="20" y="268" font-size="10.5" fill="#555">eligible n</text>
+<line x1="120.0" y1="224.0" x2="120.0" y2="206.6" stroke="#2d74b3" stroke-width="2"/>
+<circle cx="120.0" cy="224.0" r="4.5" fill="#2d74b3"/>
+<text x="128.0" y="228.0" font-size="10.5" fill="#222">0</text>
+<text x="120.0" y="250" text-anchor="middle" font-size="10.5" fill="#333">0.55</text>
+<text x="120.0" y="268" text-anchor="middle" font-size="10.5" fill="#555">20</text>
+<line x1="197.1" y1="224.0" x2="197.1" y2="171.8" stroke="#2d74b3" stroke-width="2"/>
+<circle cx="197.1" cy="206.6" r="4.5" fill="#2d74b3"/>
+<text x="205.1" y="210.6" font-size="10.5" fill="#222">1</text>
+<text x="197.1" y="250" text-anchor="middle" font-size="10.5" fill="#333">0.60</text>
+<text x="197.1" y="268" text-anchor="middle" font-size="10.5" fill="#555">20</text>
+<line x1="274.3" y1="224.0" x2="274.3" y2="183.6" stroke="#2d74b3" stroke-width="2"/>
+<circle cx="274.3" cy="196.4" r="4.5" fill="#2d74b3"/>
+<text x="282.3" y="200.4" font-size="10.5" fill="#222">2</text>
+<text x="274.3" y="250" text-anchor="middle" font-size="10.5" fill="#333">0.65</text>
+<text x="274.3" y="268" text-anchor="middle" font-size="10.5" fill="#555">20</text>
+<line x1="351.4" y1="206.6" x2="351.4" y2="166.2" stroke="#2d74b3" stroke-width="2"/>
+<circle cx="351.4" cy="179.0" r="4.5" fill="#2d74b3"/>
+<text x="359.4" y="183.0" font-size="10.5" fill="#222">5</text>
+<text x="351.4" y="250" text-anchor="middle" font-size="10.5" fill="#333">0.70</text>
+<text x="351.4" y="268" text-anchor="middle" font-size="10.5" fill="#555">20</text>
+<line x1="428.6" y1="179.0" x2="428.6" y2="156.0" stroke="#2d74b3" stroke-width="2"/>
+<circle cx="428.6" cy="166.2" r="4.5" fill="#2d74b3"/>
+<text x="436.6" y="170.2" font-size="10.5" fill="#222">9</text>
+<text x="428.6" y="250" text-anchor="middle" font-size="10.5" fill="#333">0.75</text>
+<text x="428.6" y="268" text-anchor="middle" font-size="10.5" fill="#555">19</text>
+<line x1="505.7" y1="163.8" x2="505.7" y2="125.3" stroke="#2d74b3" stroke-width="2"/>
+<circle cx="505.7" cy="145.3" r="4.5" fill="#2d74b3"/>
+<text x="513.7" y="149.3" font-size="10.5" fill="#222">22</text>
+<text x="505.7" y="250" text-anchor="middle" font-size="10.5" fill="#333">0.80</text>
+<text x="505.7" y="268" text-anchor="middle" font-size="10.5" fill="#555">14</text>
+<line x1="582.9" y1="129.0" x2="582.9" y2="109.7" stroke="#2d74b3" stroke-width="2"/>
+<circle cx="582.9" cy="116.3" r="4.5" fill="#2d74b3"/>
+<text x="590.9" y="120.3" font-size="10.5" fill="#222">72</text>
+<text x="582.9" y="250" text-anchor="middle" font-size="10.5" fill="#333">0.85</text>
+<text x="582.9" y="268" text-anchor="middle" font-size="10.5" fill="#555">7</text>
+<text x="660.0" y="150" text-anchor="middle" font-size="10" fill="#666">No baseline</text>
+<text x="660.0" y="250" text-anchor="middle" font-size="10.5" fill="#333">0.90</text>
+<text x="660.0" y="268" text-anchor="middle" font-size="10.5" fill="#555">0</text>
+<text x="20" y="314" font-size="10" fill="#666">Each load has 20 runs. Only those at or above 95% before the trigger enter the recovery analysis.</text>
+<text x="20" y="328" font-size="10" fill="#666">At &#961; = 0.90 all 20 runs were below threshold before the trigger.</text>
+</svg>

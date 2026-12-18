@@ -1,0 +1,67 @@
+{
+  "Full jitter": {
+    "stuck": 10,
+    "n": 10,
+    "lost": 0.988645497708721
+  },
+  "No retries": {
+    "stuck": 0,
+    "n": 10,
+    "lost": 0.20617656847985089
+  },
+  "Retry budget": {
+    "stuck": 0,
+    "n": 10,
+    "lost": 0.19961033183643168
+  },
+  "Deadlines + cancellation": {
+    "stuck": 0,
+    "n": 10,
+    "lost": 0.02238750180139302
+  },
+  "Deadlines + cancellation, leaf cannot abort": {
+    "stuck": 0,
+    "n": 10,
+    "lost": 0.2114989284164245
+  },
+  "Deadlines + cancellation, tier 2 drops ctx": {
+    "stuck": 10,
+    "n": 10,
+    "lost": 0.9671877898953576
+  },
+  "Deadlines + cancellation + budget, tier 2 drops ctx": {
+    "stuck": 0,
+    "n": 10,
+    "lost": 0.04037666132879934
+  },
+  "AIMD limit": {
+    "stuck": 0,
+    "n": 10,
+    "lost": 0.08031623822276723
+  },
+  "Adaptive LIFO, every tier": {
+    "stuck": 0,
+    "n": 10,
+    "lost": 0.03672843405398688
+  },
+  "Adaptive LIFO, leaf only": {
+    "stuck": 10,
+    "n": 10,
+    "lost": 0.930051491124684
+  },
+  "CoDel, every tier": {
+    "stuck": 0,
+    "n": 10,
+    "lost": 0.0692976671169874
+  },
+  "Deadlines + cancellation (det)": {
+    "stuck": 9,
+    "n": 10,
+    "lost": 0.9052808793487361
+  },
+  "Deadlines + cancellation + budget (det)": {
+    "stuck": 0,
+    "n": 10,
+    "lost": 0.10907570767972366
+  }
+}

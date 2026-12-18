@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite this version of the research artifact if you use its software or data."
+type: software
+title: "When Retries Prevent Recovery: Code, Data, and Reproduction Scripts"
+authors:
+  - family-names: Thanakanti
+    given-names: Rupesh Vyshnav Kumar Reddy
+version: "paper-1-v1"
+date-released: 2026-12-18
+license: MIT
+repository-code: "https://github.com/Rupesh-v-k-Reddy/retry-metastability"

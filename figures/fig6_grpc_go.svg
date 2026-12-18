@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 492" width="780" height="492" style="background:#fff;font-family:-apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif">
+<text x="20" y="24" font-size="14" font-weight="700" fill="#1a1a1a">Go and simulator results with 50 leaf queue slots</text>
+<text x="20" y="42" font-size="11" fill="#555">Goodput deficit (t = 20&#8211;90 s), 120 req/s, depth 3, 10 reps/policy; bar = Go gRPC mean, diamond = matched sim3</text>
+<line x1="265.0" y1="60" x2="265.0" y2="434" stroke="#ececec" stroke-width="1"/>
+<text x="265.0" y="449" text-anchor="middle" font-size="10.5" fill="#666">0%</text>
+<line x1="368.8" y1="60" x2="368.8" y2="434" stroke="#ececec" stroke-width="1"/>
+<text x="368.8" y="449" text-anchor="middle" font-size="10.5" fill="#666">25%</text>
+<line x1="472.5" y1="60" x2="472.5" y2="434" stroke="#ececec" stroke-width="1"/>
+<text x="472.5" y="449" text-anchor="middle" font-size="10.5" fill="#666">50%</text>
+<line x1="576.2" y1="60" x2="576.2" y2="434" stroke="#ececec" stroke-width="1"/>
+<text x="576.2" y="449" text-anchor="middle" font-size="10.5" fill="#666">75%</text>
+<line x1="680.0" y1="60" x2="680.0" y2="434" stroke="#ececec" stroke-width="1"/>
+<text x="680.0" y="449" text-anchor="middle" font-size="10.5" fill="#666">100%</text>
+<text x="255" y="81" text-anchor="end" font-size="10.5" fill="#222">Full jitter (every layer)</text>
+<rect x="265" y="69" width="410.5" height="16" rx="1.5" fill="#d4645e" fill-opacity="0.88"/>
+<polygon points="675.3,72.5 679.8,77.0 675.3,81.5 670.8,77.0" fill="#1a1a1a" stroke="#fff" stroke-width="0.9"/>
+<text x="667.5" y="81" text-anchor="end" font-size="10" fill="#fff">98.9% (10/10)</text>
+<text x="255" y="107" text-anchor="end" font-size="10.5" fill="#222">DL + cancel, tier 2 drops ctx</text>
+<rect x="265" y="95" width="401.9" height="16" rx="1.5" fill="#d4645e" fill-opacity="0.88"/>
+<polygon points="666.4,98.5 670.9,103.0 666.4,107.5 661.9,103.0" fill="#1a1a1a" stroke="#fff" stroke-width="0.9"/>
+<text x="658.9" y="107" text-anchor="end" font-size="10" fill="#fff">96.8% (10/10)</text>
+<text x="255" y="133" text-anchor="end" font-size="10.5" fill="#222">Adaptive LIFO, leaf only</text>
+<rect x="265" y="121" width="380.1" height="16" rx="1.5" fill="#d4645e" fill-opacity="0.88"/>
+<polygon points="651.0,124.5 655.5,129.0 651.0,133.5 646.5,129.0" fill="#1a1a1a" stroke="#fff" stroke-width="0.9"/>
+<text x="637.1" y="133" text-anchor="end" font-size="10" fill="#fff">91.6% (10/10)</text>
+<text x="255" y="159" text-anchor="end" font-size="10.5" fill="#222">DL + cancel (fixed, fresh timeout)</text>
+<rect x="265" y="147" width="370.0" height="16" rx="1.5" fill="#d4645e" fill-opacity="0.88"/>
+<polygon points="640.7,150.5 645.2,155.0 640.7,159.5 636.2,155.0" fill="#1a1a1a" stroke="#fff" stroke-width="0.9"/>
+<text x="627.0" y="159" text-anchor="end" font-size="10" fill="#fff">89.2% (10/10)</text>
+<text x="255" y="185" text-anchor="end" font-size="10.5" fill="#222">DL + cancel, leaf cannot abort</text>
+<rect x="265" y="173" width="237.9" height="16" rx="1.5" fill="#d4645e" fill-opacity="0.88"/>
+<polygon points="352.8,176.5 357.3,181.0 352.8,185.5 348.3,181.0" fill="#1a1a1a" stroke="#fff" stroke-width="0.9"/>
+<text x="510.9" y="185" font-size="10" fill="#333">57.3% (9/10)</text>
+<text x="255" y="211" text-anchor="end" font-size="10.5" fill="#222">… same, lazy leaf queue (as sim3)</text>
+<rect x="265" y="199" width="73.9" height="16" rx="1.5" fill="#2d74b3" fill-opacity="0.88"/>
+<polygon points="352.8,202.5 357.3,207.0 352.8,211.5 348.3,207.0" fill="#1a1a1a" stroke="#fff" stroke-width="0.9"/>
+<text x="360.8" y="211" font-size="10" fill="#333">17.8% (0/10)</text>
+<text x="255" y="237" text-anchor="end" font-size="10.5" fill="#222">No retries</text>
+<rect x="265" y="225" width="85.2" height="16" rx="1.5" fill="#2d74b3" fill-opacity="0.88"/>
+<polygon points="350.6,228.5 355.1,233.0 350.6,237.5 346.1,233.0" fill="#1a1a1a" stroke="#fff" stroke-width="0.9"/>
+<text x="358.6" y="237" font-size="10" fill="#333">20.5% (0/10)</text>
+<text x="255" y="263" text-anchor="end" font-size="10.5" fill="#222">Retry budget (r = 0.1)</text>
+<rect x="265" y="251" width="83.9" height="16" rx="1.5" fill="#2d74b3" fill-opacity="0.88"/>
+<polygon points="347.8,254.5 352.3,259.0 347.8,263.5 343.3,259.0" fill="#1a1a1a" stroke="#fff" stroke-width="0.9"/>
+<text x="356.9" y="263" font-size="10" fill="#333">20.2% (0/10)</text>
+<text x="255" y="289" text-anchor="end" font-size="10.5" fill="#222">DL + cancel + budget (det 50 ms)</text>
+<rect x="265" y="277" width="45.1" height="16" rx="1.5" fill="#2d74b3" fill-opacity="0.88"/>
+<polygon points="310.3,280.5 314.8,285.0 310.3,289.5 305.8,285.0" fill="#1a1a1a" stroke="#fff" stroke-width="0.9"/>
+<text x="318.3" y="289" font-size="10" fill="#333">10.9% (0/10)</text>
+<text x="255" y="315" text-anchor="end" font-size="10.5" fill="#222">AIMD adaptive limit</text>
+<rect x="265" y="303" width="35.0" height="16" rx="1.5" fill="#2d74b3" fill-opacity="0.88"/>
+<polygon points="298.3,306.5 302.8,311.0 298.3,315.5 293.8,311.0" fill="#1a1a1a" stroke="#fff" stroke-width="0.9"/>
+<text x="308.0" y="315" font-size="10" fill="#333">8.4% (0/10)</text>
+<text x="255" y="341" text-anchor="end" font-size="10.5" fill="#222">CoDel, every tier</text>
+<rect x="265" y="329" width="26.4" height="16" rx="1.5" fill="#2d74b3" fill-opacity="0.88"/>
+<polygon points="293.8,332.5 298.3,337.0 293.8,341.5 289.3,337.0" fill="#1a1a1a" stroke="#fff" stroke-width="0.9"/>
+<text x="301.8" y="341" font-size="10" fill="#333">6.4% (0/10)</text>
+<text x="255" y="367" text-anchor="end" font-size="10.5" fill="#222">Adaptive LIFO, every tier</text>
+<rect x="265" y="355" width="14.8" height="16" rx="1.5" fill="#2d74b3" fill-opacity="0.88"/>
+<polygon points="280.2,358.5 284.7,363.0 280.2,367.5 275.7,363.0" fill="#1a1a1a" stroke="#fff" stroke-width="0.9"/>
+<text x="288.2" y="367" font-size="10" fill="#333">3.6% (0/10)</text>
+<text x="255" y="393" text-anchor="end" font-size="10.5" fill="#222">DL + cancel + budget, tier 2 drops ctx</text>
+<rect x="265" y="381" width="14.3" height="16" rx="1.5" fill="#2d74b3" fill-opacity="0.88"/>
+<polygon points="281.8,384.5 286.3,389.0 281.8,393.5 277.3,389.0" fill="#1a1a1a" stroke="#fff" stroke-width="0.9"/>
+<text x="289.8" y="393" font-size="10" fill="#333">3.5% (0/10)</text>
+<text x="255" y="419" text-anchor="end" font-size="10.5" fill="#222">Deadlines + cancellation</text>
+<rect x="265" y="407" width="6.0" height="16" rx="1.5" fill="#2d74b3" fill-opacity="0.88"/>
+<polygon points="274.3,410.5 278.8,415.0 274.3,419.5 269.8,415.0" fill="#1a1a1a" stroke="#fff" stroke-width="0.9"/>
+<text x="282.3" y="419" font-size="10" fill="#333">1.5% (0/10)</text>
+<text x="20" y="470" font-size="10" fill="#666">Red bars show 9 or 10 runs with no recovery. All runs recovered for blue bars. Diamonds show simulator means.</text>
+<text x="20" y="484" font-size="10" fill="#666">With eager eviction, 9/10 runs missed recovery and all 10 ended degraded. With lazy eviction, all 10 recovered and ended healthy.</text>
+</svg>
